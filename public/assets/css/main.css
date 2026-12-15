@@ -61,6 +61,7 @@
   --mut: #b5b5b5;
   --dim: #9a9a9a;
   --gold: #f5b52e;
+  --product-bg: #f5f5f5; /* tło zdjęć produktów – karta wypełniona tym samym kolorem */
 
   --font-body: Inter, system-ui, sans-serif;
   --font-display: Oswald, sans-serif;
@@ -421,7 +422,6 @@ section {
 .focus-18 { object-position: center 18%; }
 .focus-30 { object-position: center 30%; }
 .focus-55 { object-position: center 55%; }
-.focus-60 { object-position: center 60%; }
 
 /* Statystyki / korzyści */
 .stats {
@@ -494,7 +494,8 @@ section {
   padding-top: 14px;
 }
 
-.prod .ph { height: 310px; }
+.prod .ph { height: 310px; padding: 0; background: var(--product-bg); }
+.prod .ph img { object-fit: contain; }  /* całe zdjęcie gumy, bez przycinania */
 .prod h3 { font-size: 21px; }
 .prod p { margin: 0; color: var(--mut); font-size: 15px; }
 .prod .spec { font-size: 13px; color: var(--dim); margin-top: auto; }
