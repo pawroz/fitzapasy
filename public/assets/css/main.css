@@ -495,6 +495,7 @@ section {
 }
 
 .prod .ph { height: 310px; padding: 0; background: var(--product-bg); }
+.prod .gallery-main { height: auto; aspect-ratio: 4 / 5; }  /* proporcje zdjęć produktów */
 .prod .ph img { object-fit: contain; }  /* całe zdjęcie gumy, bez przycinania */
 
 /* Galeria zdjęć produktu: duże zdjęcie + 3 miniatury (przełączanie: product-gallery.js) */
@@ -522,7 +523,7 @@ section {
 }
 
 .gallery-thumbs button {
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
   padding: 0;
   overflow: hidden;
   background: var(--product-bg);
