@@ -21,3 +21,6 @@ desktop.ini
 
 # Znaczniki pobranych plików z Windows (WSL)
 *:Zone.Identifier
+
+# Paczki ze zdjęciami (źródła; gotowe zdjęcia są w public/assets/img)
+*.zip
